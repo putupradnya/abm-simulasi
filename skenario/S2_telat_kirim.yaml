@@ -1,0 +1,6 @@
+versi_skema: 1
+domain: minimarket
+nama: Telat kirim
+dasar: S0_normal
+kejadian:
+  - {jenis: telat_kirim, hari: 10, mundur_hari: 1}

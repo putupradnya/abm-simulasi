@@ -1,0 +1,6 @@
+versi_skema: 1
+domain: minimarket
+nama: Ramai gajian
+dasar: S0_normal
+parameter:
+  pengali_kedatangan: 1.4

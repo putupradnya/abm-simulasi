@@ -1,0 +1,6 @@
+versi_skema: 1
+domain: minimarket
+nama: Staf absen
+dasar: S0_normal
+kejadian:
+  - {jenis: staf_absen, hari: 10, lama_hari: 1}

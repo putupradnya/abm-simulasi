@@ -1,0 +1,55 @@
+# Skenario dasar. Semua nilai ditulis di sini, skenario lain hanya menulis perbedaannya.
+# Rujukan [1], [2], [3] mengikuti daftar di DESAIN.md.
+versi_skema: 1
+domain: minimarket
+nama: Normal
+terkalibrasi: false
+
+parameter:
+  # Pelanggan
+  pengali_kedatangan: {nilai: 1.0, sumber: asumsi}
+  jarak_kedatangan_normal: {nilai: 1.827, sumber: literatur}   # [1]
+  jarak_kedatangan_sibuk: {nilai: 1.207, sumber: literatur}    # [1]
+  kategori_per_pelanggan: {nilai: 3, sumber: asumsi}
+  waktu_belanja_per_kategori: {nilai: 1.0, sumber: asumsi}
+  ambang_antrean_pergi: {nilai: 7, sumber: literatur}          # [3], konter deli
+  kenaikan_peluang_pergi: {nilai: 0.0125, sumber: literatur}   # [3], sekitar 10% pada antrean 15
+  respons_ganti: {nilai: 45, sumber: literatur}                # [2]
+  respons_pindah: {nilai: 31, sumber: literatur}               # [2]
+  respons_tunda: {nilai: 15, sumber: literatur}                # [2]
+  respons_batal: {nilai: 9, sumber: literatur}                 # [2], sudah dibulatkan ke total 100
+  # Staf
+  staf_tetap: {nilai: 1, sumber: asumsi}
+  staf_serbaguna: {nilai: 1, sumber: asumsi}
+  layanan_normal: {nilai: 0.752, sumber: literatur}            # [1]
+  layanan_sibuk: {nilai: 0.871, sumber: literatur}             # [1]
+  waktu_pindah: {nilai: 0.5, sumber: asumsi}
+  waktu_isi_rak: {nilai: 8, sumber: asumsi}
+  waktu_terima: {nilai: 30, sumber: asumsi}
+  # Stok
+  hitung_stok: true
+  kapasitas_rak: {nilai: 40, sumber: asumsi}
+  ambang_isi_rak: {nilai: 0.25, sumber: asumsi}
+  titik_pesan: {nilai: 300, sumber: asumsi}
+  jumlah_pesan: {nilai: 300, sumber: asumsi}
+  lama_kirim: {nilai: 1, sumber: asumsi}
+  jam_kirim: {nilai: "10:00", sumber: asumsi}
+  # Waktu
+  jam_buka: {nilai: "07:00", sumber: asumsi}
+  jam_tutup: {nilai: "22:00", sumber: asumsi}
+  jam_sibuk_mulai: {nilai: "17:00", sumber: asumsi}
+  jam_sibuk_selesai: {nilai: "20:00", sumber: asumsi}
+
+kebijakan:
+  buka_kasir_kedua: {aturan: panjang_antrean, ambang: 4}
+  pesan_ulang: {aturan: titik_pesan}
+  prioritas_staf: {aturan: kasir_dulu}
+  bantuan_staf_tetap: {aturan: saat_sepi}
+
+kejadian: []
+
+eksperimen:
+  ulangan: 50
+  benih: 2026
+  hari_pemanasan: 7
+  hari_ukur: 28

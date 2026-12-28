@@ -1,0 +1,3260 @@
+[
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "kasir_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.423679,
+    "hilang_per_hari": 147.6,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 31.4,
+    "tertunda_per_hari": 11.6,
+    "terjual_per_hari": 2562.2,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.192788,
+    "kosong_semu": 1.206532,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 638.4,
+    "staf_terima": 24.0,
+    "staf_menganggur": 958.651026,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     157.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "kasir_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.68891,
+    "hilang_per_hari": 508.6,
+    "hilang_antrean_per_hari": 95.2,
+    "hilang_rak_per_hari": 413.4,
+    "tertunda_per_hari": 82.0,
+    "terjual_per_hari": 2130.8,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.095109,
+    "kosong_semu": 1.336981,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 534.4,
+    "staf_terima": 30.0,
+    "staf_menganggur": 1057.382836,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     45.0,
+     546.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "kasir_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.342838,
+    "hilang_per_hari": 145.4,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 29.2,
+    "tertunda_per_hari": 10.6,
+    "terjual_per_hari": 2565.4,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.204921,
+    "kosong_semu": 0.995273,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 635.739057,
+    "staf_terima": 24.0,
+    "staf_menganggur": 962.79337,
+    "tetap_rak": 2.660943,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     146.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "kasir_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.527229,
+    "hilang_per_hari": 504.2,
+    "hilang_antrean_per_hari": 95.2,
+    "hilang_rak_per_hari": 409.0,
+    "tertunda_per_hari": 80.0,
+    "terjual_per_hari": 2137.2,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.107481,
+    "kosong_semu": 0.924554,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 532.360348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 1058.203887,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     45.0,
+     524.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "kasir_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.342838,
+    "hilang_per_hari": 145.4,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 29.2,
+    "tertunda_per_hari": 10.6,
+    "terjual_per_hari": 2565.4,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.233041,
+    "kosong_semu": 0.995273,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 632.91584,
+    "staf_terima": 24.0,
+    "staf_menganggur": 964.507561,
+    "tetap_rak": 7.08416,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     146.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "kasir_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.549276,
+    "hilang_per_hari": 504.8,
+    "hilang_antrean_per_hari": 95.8,
+    "hilang_rak_per_hari": 409.0,
+    "tertunda_per_hari": 80.0,
+    "terjual_per_hari": 2136.6,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.140634,
+    "kosong_semu": 0.930589,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 526.34932,
+    "staf_terima": 24.0,
+    "staf_menganggur": 1071.696316,
+    "tetap_rak": 14.05068,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.6
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     48.0,
+     524.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.423679,
+    "hilang_per_hari": 147.6,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 31.4,
+    "tertunda_per_hari": 11.6,
+    "terjual_per_hari": 2562.2,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.192788,
+    "kosong_semu": 1.206532,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 638.4,
+    "staf_terima": 24.0,
+    "staf_menganggur": 958.651026,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     157.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.68891,
+    "hilang_per_hari": 508.6,
+    "hilang_antrean_per_hari": 95.2,
+    "hilang_rak_per_hari": 413.4,
+    "tertunda_per_hari": 82.0,
+    "terjual_per_hari": 2130.8,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.095109,
+    "kosong_semu": 1.336981,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 534.4,
+    "staf_terima": 30.0,
+    "staf_menganggur": 1057.382836,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     45.0,
+     546.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.342838,
+    "hilang_per_hari": 145.4,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 29.2,
+    "tertunda_per_hari": 10.6,
+    "terjual_per_hari": 2565.4,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.204921,
+    "kosong_semu": 0.995273,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 635.739057,
+    "staf_terima": 24.0,
+    "staf_menganggur": 962.79337,
+    "tetap_rak": 2.660943,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     146.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.527229,
+    "hilang_per_hari": 504.2,
+    "hilang_antrean_per_hari": 95.2,
+    "hilang_rak_per_hari": 409.0,
+    "tertunda_per_hari": 80.0,
+    "terjual_per_hari": 2137.2,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.107481,
+    "kosong_semu": 0.924554,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 532.360348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 1058.203887,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     45.0,
+     524.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.342838,
+    "hilang_per_hari": 145.4,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 29.2,
+    "tertunda_per_hari": 10.6,
+    "terjual_per_hari": 2565.4,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.233041,
+    "kosong_semu": 0.995273,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 632.91584,
+    "staf_terima": 24.0,
+    "staf_menganggur": 964.507561,
+    "tetap_rak": 7.08416,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     146.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.549276,
+    "hilang_per_hari": 504.8,
+    "hilang_antrean_per_hari": 95.8,
+    "hilang_rak_per_hari": 409.0,
+    "tertunda_per_hari": 80.0,
+    "terjual_per_hari": 2136.6,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.140634,
+    "kosong_semu": 0.930589,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 526.34932,
+    "staf_terima": 24.0,
+    "staf_menganggur": 1071.696316,
+    "tetap_rak": 14.05068,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.6
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     48.0,
+     524.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_kritis_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.423679,
+    "hilang_per_hari": 147.6,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 31.4,
+    "tertunda_per_hari": 11.6,
+    "terjual_per_hari": 2562.2,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.192788,
+    "kosong_semu": 1.206532,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 638.4,
+    "staf_terima": 24.0,
+    "staf_menganggur": 958.651026,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     157.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_kritis_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.68891,
+    "hilang_per_hari": 508.6,
+    "hilang_antrean_per_hari": 95.2,
+    "hilang_rak_per_hari": 413.4,
+    "tertunda_per_hari": 82.0,
+    "terjual_per_hari": 2130.8,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.095109,
+    "kosong_semu": 1.336981,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 534.4,
+    "staf_terima": 30.0,
+    "staf_menganggur": 1057.382836,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     45.0,
+     546.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_kritis_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.342838,
+    "hilang_per_hari": 145.4,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 29.2,
+    "tertunda_per_hari": 10.6,
+    "terjual_per_hari": 2565.4,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.204921,
+    "kosong_semu": 0.995273,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 635.739057,
+    "staf_terima": 24.0,
+    "staf_menganggur": 962.79337,
+    "tetap_rak": 2.660943,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     146.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_kritis_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.527229,
+    "hilang_per_hari": 504.2,
+    "hilang_antrean_per_hari": 95.2,
+    "hilang_rak_per_hari": 409.0,
+    "tertunda_per_hari": 80.0,
+    "terjual_per_hari": 2137.2,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.107481,
+    "kosong_semu": 0.924554,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 532.360348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 1058.203887,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     45.0,
+     524.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_kritis_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 5.342838,
+    "hilang_per_hari": 145.4,
+    "hilang_antrean_per_hari": 116.2,
+    "hilang_rak_per_hari": 29.2,
+    "tertunda_per_hari": 10.6,
+    "terjual_per_hari": 2565.4,
+    "tunggu_sibuk": 14.833525,
+    "tunggu_sibuk_p95": 23.899196,
+    "tunggu_normal": 2.233041,
+    "kosong_semu": 0.995273,
+    "kosong_nyata": 1.872674,
+    "staf_kasir": 0.0,
+    "staf_rak": 632.91584,
+    "staf_terima": 24.0,
+    "staf_menganggur": 964.507561,
+    "tetap_rak": 7.08416,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 41.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     109.0,
+     0.0
+    ],
+    [
+     2506.0,
+     45.0,
+     146.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "tidak_pernah"
+   },
+   "rak_kritis_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 18.549276,
+    "hilang_per_hari": 504.8,
+    "hilang_antrean_per_hari": 95.8,
+    "hilang_rak_per_hari": 409.0,
+    "tertunda_per_hari": 80.0,
+    "terjual_per_hari": 2136.6,
+    "tunggu_sibuk": 15.557987,
+    "tunggu_sibuk_p95": 24.106036,
+    "tunggu_normal": 2.140634,
+    "kosong_semu": 0.930589,
+    "kosong_nyata": 16.96372,
+    "staf_kasir": 0.0,
+    "staf_rak": 526.34932,
+    "staf_terima": 24.0,
+    "staf_menganggur": 1071.696316,
+    "tetap_rak": 14.05068,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 34.6
+   },
+   "per_hari": [
+    [
+     2704.0,
+     88.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1521.0
+    ],
+    [
+     2506.0,
+     48.0,
+     524.0
+    ],
+    [
+     2843.0,
+     207.0,
+     0.0
+    ],
+    [
+     2737.0,
+     132.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "kasir_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.762769,
+    "hilang_per_hari": 102.4,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 102.0,
+    "tertunda_per_hari": 25.0,
+    "terjual_per_hari": 2594.0,
+    "tunggu_sibuk": 0.95327,
+    "tunggu_sibuk_p95": 2.552547,
+    "tunggu_normal": 0.62602,
+    "kosong_semu": 2.228159,
+    "kosong_nyata": 4.610089,
+    "staf_kasir": 182.00296,
+    "staf_rak": 630.4,
+    "staf_terima": 30.0,
+    "staf_menganggur": 778.787446,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     37.0
+    ],
+    [
+     2506.0,
+     0.0,
+     470.0
+    ],
+    [
+     2843.0,
+     0.0,
+     3.0
+    ],
+    [
+     2737.0,
+     2.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "kasir_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.234291,
+    "hilang_per_hari": 441.8,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 441.4,
+    "tertunda_per_hari": 88.0,
+    "terjual_per_hari": 2191.6,
+    "tunggu_sibuk": 0.950891,
+    "tunggu_sibuk_p95": 2.524616,
+    "tunggu_normal": 0.631817,
+    "kosong_semu": 2.28606,
+    "kosong_nyata": 17.739491,
+    "staf_kasir": 148.97832,
+    "staf_rak": 542.4,
+    "staf_terima": 30.0,
+    "staf_menganggur": 899.577516,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     1.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1606.0
+    ],
+    [
+     2506.0,
+     0.0,
+     593.0
+    ],
+    [
+     2843.0,
+     0.0,
+     3.0
+    ],
+    [
+     2737.0,
+     2.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "kasir_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.387962,
+    "hilang_per_hari": 92.2,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 91.8,
+    "tertunda_per_hari": 20.4,
+    "terjual_per_hari": 2608.8,
+    "tunggu_sibuk": 0.974883,
+    "tunggu_sibuk_p95": 2.572702,
+    "tunggu_normal": 0.629829,
+    "kosong_semu": 1.263948,
+    "kosong_nyata": 4.599703,
+    "staf_kasir": 182.871802,
+    "staf_rak": 625.818235,
+    "staf_terima": 30.0,
+    "staf_menganggur": 782.669532,
+    "tetap_rak": 4.581765,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     36.0
+    ],
+    [
+     2506.0,
+     0.0,
+     419.0
+    ],
+    [
+     2843.0,
+     0.0,
+     1.0
+    ],
+    [
+     2737.0,
+     2.0,
+     3.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "kasir_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 15.866833,
+    "hilang_per_hari": 431.8,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 431.4,
+    "tertunda_per_hari": 83.4,
+    "terjual_per_hari": 2206.2,
+    "tunggu_sibuk": 0.979101,
+    "tunggu_sibuk_p95": 2.550385,
+    "tunggu_normal": 0.63622,
+    "kosong_semu": 1.360175,
+    "kosong_nyata": 17.729988,
+    "staf_kasir": 150.107699,
+    "staf_rak": 537.078747,
+    "staf_terima": 30.0,
+    "staf_menganggur": 904.173124,
+    "tetap_rak": 5.321253,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     1.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1606.0
+    ],
+    [
+     2506.0,
+     0.0,
+     542.0
+    ],
+    [
+     2843.0,
+     0.0,
+     1.0
+    ],
+    [
+     2737.0,
+     2.0,
+     7.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "kasir_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.424708,
+    "hilang_per_hari": 93.2,
+    "hilang_antrean_per_hari": 0.0,
+    "hilang_rak_per_hari": 93.2,
+    "tertunda_per_hari": 21.0,
+    "terjual_per_hari": 2607.2,
+    "tunggu_sibuk": 1.038531,
+    "tunggu_sibuk_p95": 2.59499,
+    "tunggu_normal": 0.671697,
+    "kosong_semu": 1.215165,
+    "kosong_nyata": 4.662905,
+    "staf_kasir": 196.483867,
+    "staf_rak": 612.54285,
+    "staf_terima": 22.977082,
+    "staf_menganggur": 792.100844,
+    "tetap_rak": 29.680068,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.0
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     42.0
+    ],
+    [
+     2506.0,
+     0.0,
+     419.0
+    ],
+    [
+     2843.0,
+     0.0,
+     4.0
+    ],
+    [
+     2737.0,
+     0.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "kasir_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 15.888881,
+    "hilang_per_hari": 432.4,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 432.0,
+    "tertunda_per_hari": 83.8,
+    "terjual_per_hari": 2205.2,
+    "tunggu_sibuk": 1.058519,
+    "tunggu_sibuk_p95": 2.639866,
+    "tunggu_normal": 0.681267,
+    "kosong_semu": 1.300304,
+    "kosong_nyata": 17.712659,
+    "staf_kasir": 162.957282,
+    "staf_rak": 519.843111,
+    "staf_terima": 22.977082,
+    "staf_menganggur": 917.099854,
+    "tetap_rak": 31.179808,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     2.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1603.0
+    ],
+    [
+     2506.0,
+     0.0,
+     543.0
+    ],
+    [
+     2843.0,
+     0.0,
+     4.0
+    ],
+    [
+     2737.0,
+     2.0,
+     8.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.549644,
+    "hilang_per_hari": 96.6,
+    "hilang_antrean_per_hari": 6.6,
+    "hilang_rak_per_hari": 90.0,
+    "tertunda_per_hari": 20.0,
+    "terjual_per_hari": 2604.8,
+    "tunggu_sibuk": 3.062251,
+    "tunggu_sibuk_p95": 10.852712,
+    "tunggu_normal": 0.865109,
+    "kosong_semu": 1.336981,
+    "kosong_nyata": 4.589496,
+    "staf_kasir": 131.12812,
+    "staf_rak": 641.6,
+    "staf_terima": 30.0,
+    "staf_menganggur": 820.99513,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 2.6
+   },
+   "per_hari": [
+    [
+     2704.0,
+     2.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     37.0
+    ],
+    [
+     2506.0,
+     18.0,
+     413.0
+    ],
+    [
+     2843.0,
+     7.0,
+     0.0
+    ],
+    [
+     2737.0,
+     6.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.079959,
+    "hilang_per_hari": 437.6,
+    "hilang_antrean_per_hari": 7.4,
+    "hilang_rak_per_hari": 430.2,
+    "tertunda_per_hari": 83.2,
+    "terjual_per_hari": 2200.6,
+    "tunggu_sibuk": 3.332468,
+    "tunggu_sibuk_p95": 10.912073,
+    "tunggu_normal": 0.895619,
+    "kosong_semu": 1.351796,
+    "kosong_nyata": 17.711222,
+    "staf_kasir": 107.842696,
+    "staf_rak": 555.2,
+    "staf_terima": 30.0,
+    "staf_menganggur": 929.512602,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 2.8
+   },
+   "per_hari": [
+    [
+     2704.0,
+     6.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1601.0
+    ],
+    [
+     2506.0,
+     18.0,
+     546.0
+    ],
+    [
+     2843.0,
+     7.0,
+     0.0
+    ],
+    [
+     2737.0,
+     6.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.417359,
+    "hilang_per_hari": 93.0,
+    "hilang_antrean_per_hari": 7.4,
+    "hilang_rak_per_hari": 85.6,
+    "tertunda_per_hari": 18.0,
+    "terjual_per_hari": 2610.4,
+    "tunggu_sibuk": 3.072412,
+    "tunggu_sibuk_p95": 10.990317,
+    "tunggu_normal": 0.956257,
+    "kosong_semu": 0.924554,
+    "kosong_nyata": 4.589496,
+    "staf_kasir": 130.990734,
+    "staf_rak": 641.160348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 819.477106,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 2.8
+   },
+   "per_hari": [
+    [
+     2704.0,
+     2.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     37.0
+    ],
+    [
+     2506.0,
+     15.0,
+     391.0
+    ],
+    [
+     2843.0,
+     14.0,
+     0.0
+    ],
+    [
+     2737.0,
+     6.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 15.991769,
+    "hilang_per_hari": 435.2,
+    "hilang_antrean_per_hari": 9.4,
+    "hilang_rak_per_hari": 425.8,
+    "tertunda_per_hari": 81.2,
+    "terjual_per_hari": 2205.0,
+    "tunggu_sibuk": 3.712789,
+    "tunggu_sibuk_p95": 11.397284,
+    "tunggu_normal": 0.995303,
+    "kosong_semu": 0.939369,
+    "kosong_nyata": 17.709481,
+    "staf_kasir": 103.855327,
+    "staf_rak": 551.560348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 936.212513,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 3.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     6.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1601.0
+    ],
+    [
+     2506.0,
+     15.0,
+     524.0
+    ],
+    [
+     2843.0,
+     14.0,
+     0.0
+    ],
+    [
+     2737.0,
+     12.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.358565,
+    "hilang_per_hari": 91.4,
+    "hilang_antrean_per_hari": 7.8,
+    "hilang_rak_per_hari": 83.6,
+    "tertunda_per_hari": 18.0,
+    "terjual_per_hari": 2612.0,
+    "tunggu_sibuk": 3.054979,
+    "tunggu_sibuk_p95": 9.823285,
+    "tunggu_normal": 0.947558,
+    "kosong_semu": 0.930589,
+    "kosong_nyata": 4.59378,
+    "staf_kasir": 133.082406,
+    "staf_rak": 633.862096,
+    "staf_terima": 24.0,
+    "staf_menganggur": 830.524403,
+    "tetap_rak": 15.337904,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 3.0
+   },
+   "per_hari": [
+    [
+     2704.0,
+     8.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     37.0
+    ],
+    [
+     2506.0,
+     13.0,
+     381.0
+    ],
+    [
+     2843.0,
+     5.0,
+     0.0
+    ],
+    [
+     2737.0,
+     9.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 15.881532,
+    "hilang_per_hari": 432.2,
+    "hilang_antrean_per_hari": 6.8,
+    "hilang_rak_per_hari": 425.4,
+    "tertunda_per_hari": 81.2,
+    "terjual_per_hari": 2208.0,
+    "tunggu_sibuk": 3.109954,
+    "tunggu_sibuk_p95": 9.933462,
+    "tunggu_normal": 0.967024,
+    "kosong_semu": 0.945715,
+    "kosong_nyata": 17.684621,
+    "staf_kasir": 105.49382,
+    "staf_rak": 546.250129,
+    "staf_terima": 24.0,
+    "staf_menganggur": 945.724957,
+    "tetap_rak": 14.949871,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 2.8
+   },
+   "per_hari": [
+    [
+     2704.0,
+     8.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1599.0
+    ],
+    [
+     2506.0,
+     13.0,
+     524.0
+    ],
+    [
+     2843.0,
+     5.0,
+     0.0
+    ],
+    [
+     2737.0,
+     8.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_kritis_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.556993,
+    "hilang_per_hari": 96.8,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 96.4,
+    "tertunda_per_hari": 22.2,
+    "terjual_per_hari": 2602.4,
+    "tunggu_sibuk": 1.154397,
+    "tunggu_sibuk_p95": 3.181644,
+    "tunggu_normal": 0.650187,
+    "kosong_semu": 1.563531,
+    "kosong_nyata": 4.711067,
+    "staf_kasir": 175.91014,
+    "staf_rak": 633.6,
+    "staf_terima": 30.0,
+    "staf_menganggur": 782.300945,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     42.0
+    ],
+    [
+     2506.0,
+     0.0,
+     437.0
+    ],
+    [
+     2843.0,
+     0.0,
+     0.0
+    ],
+    [
+     2737.0,
+     2.0,
+     3.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_kritis_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 15.962372,
+    "hilang_per_hari": 434.4,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 434.0,
+    "tertunda_per_hari": 84.6,
+    "terjual_per_hari": 2202.4,
+    "tunggu_sibuk": 1.205923,
+    "tunggu_sibuk_p95": 3.471666,
+    "tunggu_normal": 0.659235,
+    "kosong_semu": 1.636545,
+    "kosong_nyata": 17.736616,
+    "staf_kasir": 142.785761,
+    "staf_rak": 544.0,
+    "staf_terima": 30.0,
+    "staf_menganggur": 906.007554,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     1.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1606.0
+    ],
+    [
+     2506.0,
+     0.0,
+     559.0
+    ],
+    [
+     2843.0,
+     0.0,
+     0.0
+    ],
+    [
+     2737.0,
+     2.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_kritis_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.387962,
+    "hilang_per_hari": 92.2,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 91.8,
+    "tertunda_per_hari": 20.4,
+    "terjual_per_hari": 2608.8,
+    "tunggu_sibuk": 1.106795,
+    "tunggu_sibuk_p95": 2.911039,
+    "tunggu_normal": 0.634655,
+    "kosong_semu": 1.140432,
+    "kosong_nyata": 4.711067,
+    "staf_kasir": 178.619444,
+    "staf_rak": 629.960348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 785.792179,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     42.0
+    ],
+    [
+     2506.0,
+     0.0,
+     410.0
+    ],
+    [
+     2843.0,
+     0.0,
+     2.0
+    ],
+    [
+     2737.0,
+     2.0,
+     5.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_kritis_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 15.778643,
+    "hilang_per_hari": 429.4,
+    "hilang_antrean_per_hari": 0.4,
+    "hilang_rak_per_hari": 429.0,
+    "tertunda_per_hari": 83.0,
+    "terjual_per_hari": 2209.0,
+    "tunggu_sibuk": 1.119379,
+    "tunggu_sibuk_p95": 2.937949,
+    "tunggu_normal": 0.641288,
+    "kosong_semu": 1.169502,
+    "kosong_nyata": 17.751275,
+    "staf_kasir": 145.967115,
+    "staf_rak": 541.960348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 905.780825,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.2
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     1.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1606.0
+    ],
+    [
+     2506.0,
+     0.0,
+     532.0
+    ],
+    [
+     2843.0,
+     0.0,
+     2.0
+    ],
+    [
+     2737.0,
+     2.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_kritis_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.358565,
+    "hilang_per_hari": 91.4,
+    "hilang_antrean_per_hari": 0.0,
+    "hilang_rak_per_hari": 91.4,
+    "tertunda_per_hari": 20.8,
+    "terjual_per_hari": 2609.2,
+    "tunggu_sibuk": 1.250032,
+    "tunggu_sibuk_p95": 3.389843,
+    "tunggu_normal": 0.678947,
+    "kosong_semu": 1.16793,
+    "kosong_nyata": 4.716852,
+    "staf_kasir": 194.215811,
+    "staf_rak": 610.324485,
+    "staf_terima": 23.511838,
+    "staf_menganggur": 796.960656,
+    "tetap_rak": 29.763677,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.0
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     0.0,
+     43.0
+    ],
+    [
+     2506.0,
+     0.0,
+     408.0
+    ],
+    [
+     2843.0,
+     0.0,
+     2.0
+    ],
+    [
+     2737.0,
+     0.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "panjang_antrean",
+    "ambang": 4
+   },
+   "rak_kritis_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 15.756596,
+    "hilang_per_hari": 428.8,
+    "hilang_antrean_per_hari": 0.0,
+    "hilang_rak_per_hari": 428.8,
+    "tertunda_per_hari": 83.8,
+    "terjual_per_hari": 2208.8,
+    "tunggu_sibuk": 1.339766,
+    "tunggu_sibuk_p95": 4.044701,
+    "tunggu_normal": 0.686751,
+    "kosong_semu": 1.199203,
+    "kosong_nyata": 17.737593,
+    "staf_kasir": 162.232275,
+    "staf_rak": 521.995613,
+    "staf_terima": 23.511838,
+    "staf_menganggur": 915.169659,
+    "tetap_rak": 28.492548,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 0.0
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     2.0
+    ],
+    [
+     2817.0,
+     0.0,
+     1604.0
+    ],
+    [
+     2506.0,
+     0.0,
+     531.0
+    ],
+    [
+     2843.0,
+     0.0,
+     2.0
+    ],
+    [
+     2737.0,
+     0.0,
+     5.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "kasir_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.953847,
+    "hilang_per_hari": 107.6,
+    "hilang_antrean_per_hari": 14.6,
+    "hilang_rak_per_hari": 93.0,
+    "tertunda_per_hari": 20.8,
+    "terjual_per_hari": 2593.0,
+    "tunggu_sibuk": 2.408362,
+    "tunggu_sibuk_p95": 14.625771,
+    "tunggu_normal": 1.6141,
+    "kosong_semu": 1.67007,
+    "kosong_nyata": 4.539703,
+    "staf_kasir": 168.534966,
+    "staf_rak": 632.0,
+    "staf_terima": 30.0,
+    "staf_menganggur": 791.705471,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     35.0
+    ],
+    [
+     2506.0,
+     45.0,
+     408.0
+    ],
+    [
+     2843.0,
+     22.0,
+     15.0
+    ],
+    [
+     2737.0,
+     2.0,
+     7.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "kasir_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.491512,
+    "hilang_per_hari": 448.8,
+    "hilang_antrean_per_hari": 14.6,
+    "hilang_rak_per_hari": 434.2,
+    "tertunda_per_hari": 85.4,
+    "terjual_per_hari": 2187.2,
+    "tunggu_sibuk": 2.954911,
+    "tunggu_sibuk_p95": 15.584568,
+    "tunggu_normal": 1.641345,
+    "kosong_semu": 1.819851,
+    "kosong_nyata": 17.567952,
+    "staf_kasir": 168.517558,
+    "staf_rak": 537.6,
+    "staf_terima": 30.0,
+    "staf_menganggur": 886.375745,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     6.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1597.0
+    ],
+    [
+     2506.0,
+     45.0,
+     546.0
+    ],
+    [
+     2843.0,
+     22.0,
+     15.0
+    ],
+    [
+     2737.0,
+     2.0,
+     7.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "kasir_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.703976,
+    "hilang_per_hari": 100.8,
+    "hilang_antrean_per_hari": 14.6,
+    "hilang_rak_per_hari": 86.2,
+    "tertunda_per_hari": 18.6,
+    "terjual_per_hari": 2602.0,
+    "tunggu_sibuk": 2.416419,
+    "tunggu_sibuk_p95": 14.625151,
+    "tunggu_normal": 1.618815,
+    "kosong_semu": 1.195095,
+    "kosong_nyata": 4.488748,
+    "staf_kasir": 168.534966,
+    "staf_rak": 629.543717,
+    "staf_terima": 30.0,
+    "staf_menganggur": 793.402718,
+    "tetap_rak": 4.056283,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     33.0
+    ],
+    [
+     2506.0,
+     45.0,
+     388.0
+    ],
+    [
+     2843.0,
+     22.0,
+     7.0
+    ],
+    [
+     2737.0,
+     2.0,
+     3.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "kasir_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.256339,
+    "hilang_per_hari": 442.4,
+    "hilang_antrean_per_hari": 14.6,
+    "hilang_rak_per_hari": 427.8,
+    "tertunda_per_hari": 82.8,
+    "terjual_per_hari": 2196.2,
+    "tunggu_sibuk": 2.961343,
+    "tunggu_sibuk_p95": 15.582171,
+    "tunggu_normal": 1.653939,
+    "kosong_semu": 1.219645,
+    "kosong_nyata": 17.68845,
+    "staf_kasir": 168.517558,
+    "staf_rak": 538.343717,
+    "staf_terima": 30.0,
+    "staf_menganggur": 885.687835,
+    "tetap_rak": 4.056283,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     2.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1600.0
+    ],
+    [
+     2506.0,
+     45.0,
+     524.0
+    ],
+    [
+     2843.0,
+     22.0,
+     7.0
+    ],
+    [
+     2737.0,
+     2.0,
+     6.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "kasir_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.718674,
+    "hilang_per_hari": 101.2,
+    "hilang_antrean_per_hari": 15.2,
+    "hilang_rak_per_hari": 86.0,
+    "tertunda_per_hari": 18.4,
+    "terjual_per_hari": 2601.8,
+    "tunggu_sibuk": 2.521055,
+    "tunggu_sibuk_p95": 14.625151,
+    "tunggu_normal": 1.666553,
+    "kosong_semu": 0.962918,
+    "kosong_nyata": 4.683045,
+    "staf_kasir": 168.719472,
+    "staf_rak": 614.516117,
+    "staf_terima": 24.0,
+    "staf_menganggur": 813.727931,
+    "tetap_rak": 29.883883,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.6
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     38.0
+    ],
+    [
+     2506.0,
+     48.0,
+     391.0
+    ],
+    [
+     2843.0,
+     22.0,
+     1.0
+    ],
+    [
+     2737.0,
+     2.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "kasir_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.24164,
+    "hilang_per_hari": 442.0,
+    "hilang_antrean_per_hari": 15.2,
+    "hilang_rak_per_hari": 426.8,
+    "tertunda_per_hari": 81.2,
+    "terjual_per_hari": 2198.2,
+    "tunggu_sibuk": 3.074926,
+    "tunggu_sibuk_p95": 15.582171,
+    "tunggu_normal": 1.695457,
+    "kosong_semu": 0.984341,
+    "kosong_nyata": 17.717029,
+    "staf_kasir": 168.699246,
+    "staf_rak": 534.034095,
+    "staf_terima": 24.0,
+    "staf_menganggur": 896.130492,
+    "tetap_rak": 25.565905,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.6
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1603.0
+    ],
+    [
+     2506.0,
+     48.0,
+     524.0
+    ],
+    [
+     2843.0,
+     22.0,
+     1.0
+    ],
+    [
+     2737.0,
+     2.0,
+     6.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.968546,
+    "hilang_per_hari": 108.0,
+    "hilang_antrean_per_hari": 26.4,
+    "hilang_rak_per_hari": 81.6,
+    "tertunda_per_hari": 18.0,
+    "terjual_per_hari": 2595.4,
+    "tunggu_sibuk": 4.830915,
+    "tunggu_sibuk_p95": 17.494914,
+    "tunggu_normal": 1.695998,
+    "kosong_semu": 1.337592,
+    "kosong_nyata": 4.257256,
+    "staf_kasir": 107.311658,
+    "staf_rak": 635.2,
+    "staf_terima": 30.0,
+    "staf_menganggur": 852.377926,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 9.6
+   },
+   "per_hari": [
+    [
+     2704.0,
+     13.0,
+     0.0
+    ],
+    [
+     2817.0,
+     10.0,
+     27.0
+    ],
+    [
+     2506.0,
+     45.0,
+     381.0
+    ],
+    [
+     2843.0,
+     51.0,
+     0.0
+    ],
+    [
+     2737.0,
+     13.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.638495,
+    "hilang_per_hari": 452.8,
+    "hilang_antrean_per_hari": 25.6,
+    "hilang_rak_per_hari": 427.2,
+    "tertunda_per_hari": 83.0,
+    "terjual_per_hari": 2185.6,
+    "tunggu_sibuk": 5.655056,
+    "tunggu_sibuk_p95": 18.32316,
+    "tunggu_normal": 1.707769,
+    "kosong_semu": 1.352407,
+    "kosong_nyata": 17.530682,
+    "staf_kasir": 118.537323,
+    "staf_rak": 544.0,
+    "staf_terima": 30.0,
+    "staf_menganggur": 931.079127,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 9.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     17.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1587.0
+    ],
+    [
+     2506.0,
+     45.0,
+     546.0
+    ],
+    [
+     2843.0,
+     51.0,
+     0.0
+    ],
+    [
+     2737.0,
+     11.0,
+     3.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.740722,
+    "hilang_per_hari": 101.8,
+    "hilang_antrean_per_hari": 24.6,
+    "hilang_rak_per_hari": 77.2,
+    "tertunda_per_hari": 16.0,
+    "terjual_per_hari": 2603.6,
+    "tunggu_sibuk": 4.661534,
+    "tunggu_sibuk_p95": 16.39343,
+    "tunggu_normal": 1.698447,
+    "kosong_semu": 0.925395,
+    "kosong_nyata": 4.257256,
+    "staf_kasir": 110.614725,
+    "staf_rak": 631.560348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 850.129147,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 9.0
+   },
+   "per_hari": [
+    [
+     2704.0,
+     13.0,
+     0.0
+    ],
+    [
+     2817.0,
+     10.0,
+     27.0
+    ],
+    [
+     2506.0,
+     45.0,
+     359.0
+    ],
+    [
+     2843.0,
+     49.0,
+     0.0
+    ],
+    [
+     2737.0,
+     6.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.432718,
+    "hilang_per_hari": 447.2,
+    "hilang_antrean_per_hari": 24.4,
+    "hilang_rak_per_hari": 422.8,
+    "tertunda_per_hari": 81.0,
+    "terjual_per_hari": 2193.2,
+    "tunggu_sibuk": 5.514827,
+    "tunggu_sibuk_p95": 16.897331,
+    "tunggu_normal": 1.711876,
+    "kosong_semu": 0.94021,
+    "kosong_nyata": 17.530682,
+    "staf_kasir": 122.610508,
+    "staf_rak": 540.360348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 927.761505,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 9.0
+   },
+   "per_hari": [
+    [
+     2704.0,
+     17.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1587.0
+    ],
+    [
+     2506.0,
+     45.0,
+     524.0
+    ],
+    [
+     2843.0,
+     49.0,
+     0.0
+    ],
+    [
+     2737.0,
+     7.0,
+     3.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.711325,
+    "hilang_per_hari": 101.0,
+    "hilang_antrean_per_hari": 22.2,
+    "hilang_rak_per_hari": 78.8,
+    "tertunda_per_hari": 16.6,
+    "terjual_per_hari": 2603.8,
+    "tunggu_sibuk": 4.010548,
+    "tunggu_sibuk_p95": 14.631346,
+    "tunggu_normal": 1.777029,
+    "kosong_semu": 0.945068,
+    "kosong_nyata": 4.291041,
+    "staf_kasir": 111.622657,
+    "staf_rak": 634.459799,
+    "staf_terima": 24.0,
+    "staf_menganggur": 851.040453,
+    "tetap_rak": 14.740201,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 8.0
+   },
+   "per_hari": [
+    [
+     2704.0,
+     2.0,
+     0.0
+    ],
+    [
+     2817.0,
+     19.0,
+     29.0
+    ],
+    [
+     2506.0,
+     48.0,
+     365.0
+    ],
+    [
+     2843.0,
+     35.0,
+     0.0
+    ],
+    [
+     2737.0,
+     7.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.432718,
+    "hilang_per_hari": 447.2,
+    "hilang_antrean_per_hari": 22.6,
+    "hilang_rak_per_hari": 424.6,
+    "tertunda_per_hari": 81.2,
+    "terjual_per_hari": 2193.0,
+    "tunggu_sibuk": 4.786517,
+    "tunggu_sibuk_p95": 15.585211,
+    "tunggu_normal": 1.785805,
+    "kosong_semu": 0.945404,
+    "kosong_nyata": 17.637941,
+    "staf_kasir": 118.768851,
+    "staf_rak": 543.616744,
+    "staf_terima": 24.0,
+    "staf_menganggur": 933.614405,
+    "tetap_rak": 14.383256,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 8.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     8.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1595.0
+    ],
+    [
+     2506.0,
+     48.0,
+     524.0
+    ],
+    [
+     2843.0,
+     35.0,
+     0.0
+    ],
+    [
+     2737.0,
+     18.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_kritis_dulu",
+   "tidak_pernah",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.902403,
+    "hilang_per_hari": 106.2,
+    "hilang_antrean_per_hari": 14.6,
+    "hilang_rak_per_hari": 91.6,
+    "tertunda_per_hari": 20.2,
+    "terjual_per_hari": 2595.0,
+    "tunggu_sibuk": 2.537366,
+    "tunggu_sibuk_p95": 14.625151,
+    "tunggu_normal": 1.60794,
+    "kosong_semu": 1.543454,
+    "kosong_nyata": 4.538665,
+    "staf_kasir": 162.134966,
+    "staf_rak": 632.0,
+    "staf_terima": 30.0,
+    "staf_menganggur": 796.734427,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     33.0
+    ],
+    [
+     2506.0,
+     45.0,
+     413.0
+    ],
+    [
+     2843.0,
+     22.0,
+     10.0
+    ],
+    [
+     2737.0,
+     2.0,
+     2.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_kritis_dulu",
+   "tidak_pernah",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.454766,
+    "hilang_per_hari": 447.8,
+    "hilang_antrean_per_hari": 14.6,
+    "hilang_rak_per_hari": 433.2,
+    "tertunda_per_hari": 84.0,
+    "terjual_per_hari": 2189.6,
+    "tunggu_sibuk": 3.064429,
+    "tunggu_sibuk_p95": 15.582171,
+    "tunggu_normal": 1.641345,
+    "kosong_semu": 1.662854,
+    "kosong_nyata": 17.635289,
+    "staf_kasir": 162.407038,
+    "staf_rak": 536.0,
+    "staf_terima": 30.0,
+    "staf_menganggur": 892.462355,
+    "tetap_rak": 0.0,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.4
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     2.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1600.0
+    ],
+    [
+     2506.0,
+     45.0,
+     546.0
+    ],
+    [
+     2843.0,
+     22.0,
+     10.0
+    ],
+    [
+     2737.0,
+     2.0,
+     8.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_kritis_dulu",
+   "saat_rak_kosong",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.748071,
+    "hilang_per_hari": 102.0,
+    "hilang_antrean_per_hari": 16.0,
+    "hilang_rak_per_hari": 86.0,
+    "tertunda_per_hari": 18.0,
+    "terjual_per_hari": 2601.4,
+    "tunggu_sibuk": 2.538812,
+    "tunggu_sibuk_p95": 14.62639,
+    "tunggu_normal": 1.61882,
+    "kosong_semu": 1.091811,
+    "kosong_nyata": 4.538665,
+    "staf_kasir": 165.071572,
+    "staf_rak": 629.960348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 797.013716,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.8
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     33.0
+    ],
+    [
+     2506.0,
+     45.0,
+     391.0
+    ],
+    [
+     2843.0,
+     29.0,
+     2.0
+    ],
+    [
+     2737.0,
+     2.0,
+     4.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_kritis_dulu",
+   "saat_rak_kosong",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.271037,
+    "hilang_per_hari": 442.8,
+    "hilang_antrean_per_hari": 16.0,
+    "hilang_rak_per_hari": 426.8,
+    "tertunda_per_hari": 82.0,
+    "terjual_per_hari": 2196.6,
+    "tunggu_sibuk": 3.12926,
+    "tunggu_sibuk_p95": 15.584568,
+    "tunggu_normal": 1.653939,
+    "kosong_semu": 1.111148,
+    "kosong_nyata": 17.68845,
+    "staf_kasir": 163.743644,
+    "staf_rak": 537.160348,
+    "staf_terima": 30.0,
+    "staf_menganggur": 892.742648,
+    "tetap_rak": 3.639652,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.8
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     2.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1600.0
+    ],
+    [
+     2506.0,
+     45.0,
+     524.0
+    ],
+    [
+     2843.0,
+     29.0,
+     2.0
+    ],
+    [
+     2737.0,
+     2.0,
+     6.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_kritis_dulu",
+   "saat_sepi",
+   "titik_pesan"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 3.718674,
+    "hilang_per_hari": 101.2,
+    "hilang_antrean_per_hari": 15.2,
+    "hilang_rak_per_hari": 86.0,
+    "tertunda_per_hari": 18.4,
+    "terjual_per_hari": 2601.8,
+    "tunggu_sibuk": 2.520783,
+    "tunggu_sibuk_p95": 14.625151,
+    "tunggu_normal": 1.666553,
+    "kosong_semu": 0.953951,
+    "kosong_nyata": 4.683045,
+    "staf_kasir": 168.686234,
+    "staf_rak": 614.516117,
+    "staf_terima": 24.0,
+    "staf_menganggur": 813.761168,
+    "tetap_rak": 29.883883,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.6
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     38.0
+    ],
+    [
+     2506.0,
+     48.0,
+     391.0
+    ],
+    [
+     2843.0,
+     22.0,
+     1.0
+    ],
+    [
+     2737.0,
+     2.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ {
+  "kebijakan": [
+   {
+    "aturan": "jadwal_jam",
+    "mulai": 16.5,
+    "selesai": 20,
+    "jumlah": 1
+   },
+   "rak_kritis_dulu",
+   "saat_sepi",
+   "rutin_harian"
+  ],
+  "hasil": {
+   "kpi": {
+    "hilang_persen": 16.248989,
+    "hilang_per_hari": 442.2,
+    "hilang_antrean_per_hari": 15.6,
+    "hilang_rak_per_hari": 426.6,
+    "tertunda_per_hari": 81.2,
+    "terjual_per_hari": 2198.0,
+    "tunggu_sibuk": 3.115615,
+    "tunggu_sibuk_p95": 15.584503,
+    "tunggu_normal": 1.695425,
+    "kosong_semu": 0.972741,
+    "kosong_nyata": 17.717029,
+    "staf_kasir": 167.837799,
+    "staf_rak": 534.482659,
+    "staf_terima": 24.0,
+    "staf_menganggur": 895.427475,
+    "tetap_rak": 25.117341,
+    "pelanggan_per_hari": 918.8,
+    "pergi_per_hari": 5.8
+   },
+   "per_hari": [
+    [
+     2704.0,
+     0.0,
+     0.0
+    ],
+    [
+     2817.0,
+     4.0,
+     1603.0
+    ],
+    [
+     2506.0,
+     48.0,
+     524.0
+    ],
+    [
+     2843.0,
+     22.0,
+     1.0
+    ],
+    [
+     2737.0,
+     4.0,
+     5.0
+    ]
+   ]
+  }
+ }
+]

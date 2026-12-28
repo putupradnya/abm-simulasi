@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Animasi simulasi toko</title>
+<style>
+  :root { color-scheme: var(--skema); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--dasar); color: var(--teks); font: 15px/1.45 system-ui, sans-serif; }
+  .kendali { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+  .jam { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; min-width: 78px; }
+  button, select { font: inherit; color: var(--teks); background: var(--bidang); border: 1px solid var(--garis);
+    border-radius: 8px; min-height: 40px; padding: 0 14px; cursor: pointer; }
+  button:hover, select:hover { border-color: var(--redup); }
+  #putar { background: var(--utama); border-color: var(--utama); color: #fff; font-weight: 600; min-width: 92px; }
+  :focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
+  input[type=range] { width: 100%; height: 28px; margin: 0; accent-color: var(--utama); cursor: pointer; }
+  .linimasa { margin: 10px 0 4px; }
+  .toko-toko { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 24px; }
+  h2 { font-size: 18px; margin: 12px 0 6px; overflow-wrap: anywhere; }
+  .angka { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 10px 0 6px; }
+  .angka div { min-width: 92px; }
+  .angka dt { color: var(--redup); font-size: 13px; }
+  .angka dd { margin: 0; font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .staf { margin: 0 0 8px; padding: 0; list-style: none; min-height: 44px; }
+  .staf span { color: var(--redup); }
+  canvas { display: block; width: 100%; }
+  .denah { border: 1px solid var(--garis); border-radius: 8px; }
+  .adegan { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--garis); border-radius: 8px; overflow: hidden;
+    cursor: grab; touch-action: pan-y; user-select: none; }
+  .adegan:active { cursor: grabbing; }
+  .adegan canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .adegan canvas + canvas { pointer-events: none; }
+  @media (max-width: 560px) { .adegan { aspect-ratio: 4 / 3; } }
+  .logika { border: 1px solid var(--garis); border-radius: 8px; padding: 10px 12px; margin: 8px 0; }
+  .logika h3 { font-size: 15px; margin: 0; }
+  .logika .kepala { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .logika .kepala h3 { margin-right: 6px; }
+  .logika button { min-height: 32px; padding: 0 10px; }
+  .logika button[aria-pressed=true] { border-color: var(--utama); box-shadow: inset 0 0 0 1px var(--utama); }
+  .logika .isi { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 4px 24px; }
+  .logika h4 { font-size: 13px; font-weight: 600; color: var(--redup); margin: 10px 0 2px; }
+  .logika ol, .logika ul { margin: 0; padding: 0; list-style: none; }
+  .logika li { padding: 4px 8px; border-radius: 6px; border-left: 3px solid transparent; overflow-wrap: anywhere; }
+  .logika li.pakai { background: var(--bidang); border-left-color: var(--utama); }
+  .logika li.mati { color: var(--redup); text-decoration: line-through; }
+  .logika .catatan { min-height: 150px; }
+  .logika time { color: var(--redup); font-variant-numeric: tabular-nums; margin-right: 6px; }
+  .kamera { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 0; }
+  .kamera button { min-width: 40px; }
+  .kamera button[aria-pressed=true] { border-color: var(--utama); box-shadow: inset 0 0 0 1px var(--utama); }
+  .petunjuk { color: var(--redup); font-size: 13px; }
+  [hidden] { display: none !important; }
+  .legenda { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 10px 0 0; padding: 0; list-style: none;
+    font-size: 13px; color: var(--redup); }
+  .legenda i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; }
+</style>
+</head>
+<body>
+<div class="kendali">
+  <button id="putar" type="button">Putar</button>
+  <span class="jam" id="jam"></span>
+  <label>Kecepatan
+    <select id="laju">
+      <option value="0.016667">Waktu nyata</option>
+      <option value="0.083333">5 detik per detik</option>
+      <option value="0.25" selected>15 detik per detik</option>
+      <option value="0.5">30 detik per detik</option>
+      <option value="1">1 menit per detik</option>
+      <option value="3">3 menit per detik</option>
+      <option value="10">10 menit per detik</option>
+    </select>
+  </label>
+  <label>Tampilan
+    <select id="ragam"><option value="3d" selected>Toko 3D</option><option value="2d">Denah 2D</option></select>
+  </label>
+  <button type="button" id="ke-buka">Ke jam buka</button>
+  <button type="button" id="ke-sibuk">Ke jam sibuk</button>
+</div>
+<div class="linimasa"><input type="range" id="waktu" step="0.5" aria-label="Waktu dalam hari"></div>
+<div class="kamera" id="kamera" role="group" aria-label="Kamera">
+  <button type="button" data-sudut="semua" aria-pressed="true">Seluruh toko</button>
+  <button type="button" data-sudut="rak" aria-pressed="false">Lorong rak</button>
+  <button type="button" data-sudut="kasir" aria-pressed="false">Kasir</button>
+  <button type="button" data-sudut="ikuti" aria-pressed="false">Ikuti pelanggan</button>
+  <button type="button" id="dekat" aria-label="Perbesar">+</button>
+  <button type="button" id="jauh" aria-label="Perkecil">−</button>
+  <span class="petunjuk">Seret untuk memutar. Shift + seret untuk menggeser. Ctrl + gulir untuk memperbesar.</span>
+</div>
+<p class="petunjuk" id="tanpa3d" hidden>Browser ini tidak bisa menampilkan 3D, jadi yang dipakai denah 2D.</p>
+<div class="toko-toko" id="toko-toko"></div>
+<ul class="legenda" id="legenda"></ul>
+
+<script>
+__TOKO3D__
+</script>
+<script>
+"use strict";
+const DATA = __DATA__;
+const W = __WARNA__;
+for (const [k, v] of Object.entries(W)) document.documentElement.style.setProperty("--" + k, v);
+
+// Denah dalam satuan sendiri, lalu diskalakan ke lebar layar.
+const LEBAR = 1000, TINGGI = 620;
+const KOLOM = [45, 285, 525, 765], BARIS = [100, 205, 310], LEBAR_RAK = 190;
+const LORONG = [22, 260, 500, 740, 978], BELAKANG_KASIR = 600;
+const PINTU = { x: 990, y: 420 }, GUDANG = { x: 500, y: 62 };
+// Satuan denah per menit. Pada putaran lambat orang berjalan lebih cepat, mendekati langkah manusia.
+const kecepatan = () => Math.max(900, Math.min(3750, 75 / Number(el("laju").value)));
+const rakDi = k => ({ x: KOLOM[k % 4], y: BARIS[Math.floor(k / 4)] });
+const depanRak = (k, geser) => ({ x: rakDi(k).x + geser, y: rakDi(k).y + 62 });
+const jamTeks = m => String(Math.floor(m / 60)).padStart(2, "0") + "." + String(Math.floor(m % 60)).padStart(2, "0");
+const angka = (x, d = 0) => x.toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+function rute(a, b, lorong) {
+  if (Math.abs(a.y - b.y) < 2) return [a, b];
+  const x = lorong.reduce((p, q) =>
+    Math.abs(a.x - q) + Math.abs(b.x - q) < Math.abs(a.x - p) + Math.abs(b.x - p) ? q : p);
+  return [a, { x, y: a.y }, { x, y: b.y }, b];
+}
+
+// Staf masuk dan keluar kasir lewat sisi kanan, di belakang meja.
+function ruteStaf(a, b) {
+  if (a.y < 500 && b.y < 500) return rute(a, b, LORONG);
+  const x = LORONG[4], y = BELAKANG_KASIR;
+  const keJalur = p => p.y >= 500 ? [p, { x: p.x, y }, { x, y }] : [p, { x, y: p.y }];
+  if (a.y >= 500 && b.y >= 500) return [a, { x: a.x, y }, { x: b.x, y }, b];
+  return [...keJalur(a), ...keJalur(b).reverse()];
+}
+
+class Benda {
+  constructor(titik) { this.jalur = [titik]; this.mulai = 0; this.lama = 0; }
+  panjang() {
+    let p = 0;
+    for (let i = 1; i < this.jalur.length; i++)
+      p += Math.hypot(this.jalur[i].x - this.jalur[i - 1].x, this.jalur[i].y - this.jalur[i - 1].y);
+    return p;
+  }
+  pergi(tujuan, t, batas, staf = false) {
+    this.jalur = staf ? ruteStaf(this.posisi(t), tujuan) : rute(this.posisi(t), tujuan, LORONG);
+    this.mulai = t;
+    this.lama = Math.min(this.panjang() / kecepatan(), batas);
+  }
+  posisi(t) { const { x, y } = this.gerak(t); return { x, y }; }
+  gerak(t) {  // titik, arah langkah, dan jarak yang sudah ditempuh
+    const akhir = { ...this.jalur[this.jalur.length - 1], jalan: false, tempuh: 0 };
+    if (this.lama <= 0 || t >= this.mulai + this.lama) return akhir;
+    const tempuh = this.panjang() * Math.max(t - this.mulai, 0) / this.lama;
+    let sisa = tempuh;
+    for (let i = 1; i < this.jalur.length; i++) {
+      const a = this.jalur[i - 1], b = this.jalur[i], d = Math.hypot(b.x - a.x, b.y - a.y);
+      if (sisa <= d && d > 0) 
+        return { x: a.x + (b.x - a.x) * sisa / d, y: a.y + (b.y - a.y) * sisa / d, dx: b.x - a.x, dy: b.y - a.y, jalan: true, tempuh };
+      sisa -= d;
+    }
+    return akhir;
+  }
+}
+
+const NAMA_STAF = { tetap: "Staf tetap", serbaguna: "Staf serbaguna" };
+
+class Toko {
+  constructor(data, wadah) {
+    this.d = data.rekaman;
+    this.jumlahKasir = this.d.staf.length;
+    this.jarakKasir = Math.min(120, 620 / this.jumlahKasir);
+    // Staf tetap menempati kasir paling kanan, dekat pintu.
+    this.urutKasir = this.d.staf.map((_, i) => i).sort((a, b) =>
+      (this.d.staf[a][0] !== "tetap") - (this.d.staf[b][0] !== "tetap") || a - b);
+    this.bangun(data.nama, wadah);
+    this.ulang();
+  }
+  bangun(nama, wadah) {
+    const buat = (tag, kelas, teks) => {
+      const e = document.createElement(tag);
+      if (kelas) e.className = kelas;
+      if (teks) e.textContent = teks;
+      return e;
+    };
+    const blok = buat("section");
+    blok.append(buat("h2", "", nama));
+    const dl = buat("dl", "angka");
+    this.angka = {};
+    for (const [k, label] of [["antre", "Antrean"], ["kosong", "Rak kosong"], ["jual", "Terjual"],
+      ["hilangRak", "Hilang, rak kosong"], ["hilangAntre", "Hilang, antrean"], ["tunggu", "Rata-rata tunggu"]]) {
+      const d = buat("div");
+      d.append(buat("dt", "", label), this.angka[k] = buat("dd"));
+      dl.append(d);
+    }
+    this.daftarStaf = buat("ul", "staf");
+    this.kanvas = buat("canvas", "denah");
+    this.kanvas.setAttribute("role", "img");
+    this.kanvas.setAttribute("aria-label", "Denah toko: 12 rak, kasir, gudang, pelanggan, dan staf untuk " + nama);
+    const bingkai = this.bingkai = buat("div", "adegan");
+    bingkai.tabIndex = 0;
+    bingkai.setAttribute("role", "img");
+    bingkai.setAttribute("aria-label", "Toko 3D untuk " + nama + ". Tombol panah memutar kamera, plus dan minus mengatur jarak.");
+    const utama = buat("canvas"), teks = buat("canvas");
+    bingkai.append(utama, teks);
+    this.panel = buat("div", "logika");
+    this.panel.setAttribute("role", "group");
+    this.panel.setAttribute("aria-label", "Keputusan agen untuk " + nama);
+    const kepala = buat("div", "kepala");
+    kepala.append(buat("h3", "", "Keputusan agen"));
+    this.tombol = new Map();
+    const agen = [...this.d.staf.map(([k, n], i) => ["staf" + i, NAMA_STAF[k] + " " + n]), ["pelanggan", "Pelanggan"], ["kepala", "Kepala toko"]];
+    for (const [kunci, label] of agen) {
+      const b = buat("button", "", label);
+      b.type = "button";
+      b.onclick = () => { diamati = kunci; tampil(); };
+      this.tombol.set(kunci, b);
+      kepala.append(b);
+    }
+    this.isiPanel = buat("div", "isi");
+    this.panel.append(kepala, this.isiPanel);
+    blok.append(bingkai, this.kanvas, dl, this.daftarStaf, this.panel);
+    wadah.append(blok);
+    try { this.adegan = new Pemandangan(utama, teks); } catch (e) { console.warn("Tampilan 3D gagal:", e.message); }
+  }
+  ulang() {
+    this.ke = 0;
+    this.rak = this.d.rak.slice();
+    this.gudang = this.d.gudang.slice();
+    this.pelanggan = new Map();
+    this.antrean = [];
+    this.catatan = new Map();  // agen -> keputusan terakhirnya, yang terbaru di depan
+    this.jual = this.hilangRak = this.hilangAntre = this.jumlahTunggu = this.kaliTunggu = 0;
+    this.staf = this.d.staf.map(([kelompok, nomor, status, lokasi, rak], i) =>
+      ({ kelompok, nomor, status, lokasi, rak, benda: new Benda(lokasi === "kasir" ? this.kasir(i) : this.tempatGudang(i)) }));
+  }
+  kasir(i) { return { x: 900 - this.urutKasir.indexOf(i) * this.jarakKasir, y: 558 }; }
+  tempatGudang(i) { return { x: GUDANG.x + 60 + i * 30, y: GUDANG.y }; }
+  tempatAntre(i) {
+    const awal = 900 - (this.jumlahKasir - 1) * this.jarakKasir - 75;
+    const muat = Math.floor((awal - 40) / 36) + 1;
+    return { x: awal - (i % muat) * 36, y: 484 - Math.floor(i / muat) * 32 };
+  }
+  catat(agen, t, bagian, aturan, teks) {
+    const c = this.catatan.get(agen) ?? [];
+    c.unshift({ t, bagian, aturan, teks });
+    c.length = Math.min(c.length, 5);
+    this.catatan.set(agen, c);
+  }
+  terlihat(nilai) {  // {antrean: 4} menjadi "antrean: 4 orang"
+    return Object.entries(nilai).map(([u, v]) => {
+      const [label, satuan] = this.d.logika.ukuran[u];
+      return u === "jam" ? "pukul " + jamTeks(v * 60) : v === 0 ? "tidak ada " + label : `${label}: ${angka(v)} ${label.startsWith(satuan) ? "" : satuan}`.trim();
+    }).join(", ");
+  }
+  keluar(p, t) { p.tahap = "pulang"; p.benda.pergi(PINTU, t, 1); p.hapus = t + p.benda.lama; }
+  terapkan([t, jenis, id, a, b, c, d]) {
+    const p = this.pelanggan.get(id);
+    switch (jenis) {
+      case "datang":
+        this.pelanggan.set(id, { benda: new Benda(PINTU), geser: 20 + (id * 47) % 150, status: "belanja", tahap: "masuk", isi: [] });
+        break;
+      case "zona": p.tahap = "zona"; p.benda.pergi(depanRak(a, p.geser), t, b); break;
+      case "ambil":
+        if (b !== "ada") p.tanda = { t, teks: b === "ganti" ? "ganti" : b === "tunda" ? "tunda" : "batal" };
+        if (b === "ada" || b === "ganti") p.isi.push(a);
+        if (c >= 0) this.catat("pelanggan", t, "pelanggan_rak", c, `rak ${a + 1} kosong → ` +
+          { ganti: "ambil barang lain", tunda: "tunda membeli", hilang: "tidak jadi beli di sini" }[b]);
+        if (b === "hilang") this.hilangRak++;
+        break;
+      case "timbang":
+        this.catat("pelanggan", t, "pelanggan_antrean", a, `antrean: ${b} orang, peluang pergi ${angka(c, 1)}% → ` + (d ? "pergi" : "tetap mengantre"));
+        break;
+      case "putusan": {
+        const s = this.staf[id], bagian = "staf_" + s.kelompok, maka = this.d.logika[bagian][a].maka, sebab = this.terlihat(c);
+        this.catat("staf" + id, t, bagian, a, (sebab ? sebab + " → " : "") + maka);
+        if (b === "ke_kasir" || b === "ke_rak") s.pikir = { t, teks: (sebab ? sebab.split(", ")[0] + ", " : "") + maka };
+        break;
+      }
+      case "pesan":
+        this.catat("kepala", t, "pesanan", a, `kategori ${id + 1}, stok dan pesanan ${angka(c)} → pesan ${angka(b)} unit`);
+        break;
+      case "antre":
+        p.tahap = "antre";
+        this.antrean.push(id);
+        p.benda.pergi(this.tempatAntre(this.antrean.length - 1), t, 0.4);
+        break;
+      case "layan": {
+        this.antrean.shift();
+        const k = this.kasir(a);
+        p.tahap = "layan";
+        p.benda.pergi({ x: k.x, y: 486 }, t, 0.15);
+        this.antrean.forEach((n, i) => this.pelanggan.get(n).benda.pergi(this.tempatAntre(i), t, 0.2));
+        this.jumlahTunggu += b;
+        this.kaliTunggu++;
+        break;
+      }
+      case "bayar": this.jual += a; this.keluar(p, t); break;
+      case "pergi": this.hilangAntre += a; p.status = "pergi"; this.keluar(p, t); break;
+      case "kosong": p.status = "pergi"; this.keluar(p, t); break;
+      case "rak": this.rak[id] = a; this.gudang[id] = b; break;
+      case "staf": {
+        const s = this.staf[id];
+        Object.assign(s, { status: a, lokasi: b, rak: c });
+        if (a === "pindah") s.benda.pergi(b === "kasir" ? this.kasir(id) : this.tempatGudang(id), t, this.d.waktu_pindah, true);
+        else if (a === "rak") s.benda.pergi(depanRak(c, 172), t, 0.5, true);
+        else if (a === "terima") s.benda.pergi(this.tempatGudang(id), t, 0.5, true);
+        break;
+      }
+    }
+  }
+  maju(t) {
+    const p = this.d.peristiwa;
+    if (this.ke && p[this.ke - 1][0] > t) this.ulang();
+    while (this.ke < p.length && p[this.ke][0] <= t) this.terapkan(p[this.ke++]);
+    for (const [id, x] of this.pelanggan) if (x.hapus !== undefined && t >= x.hapus) this.pelanggan.delete(id);
+  }
+  tulis() {
+    const a = this.angka;
+    a.antre.textContent = angka(this.antrean.length) + " orang";
+    a.kosong.textContent = angka(this.rak.filter(x => x === 0).length) + " dari 12";
+    a.jual.textContent = angka(this.jual) + " unit";
+    a.hilangRak.textContent = angka(this.hilangRak) + " unit";
+    a.hilangAntre.textContent = angka(this.hilangAntre) + " unit";
+    a.tunggu.textContent = this.kaliTunggu ? angka(this.jumlahTunggu / this.kaliTunggu, 1) + " menit" : "-";
+    const kerja = s => ({ melayani: "melayani pelanggan", siaga: "menunggu di kasir", rak: "mengisi rak " + (s.rak + 1),
+      pindah: "berjalan ke " + (s.lokasi === "kasir" ? "kasir" : "rak"), terima: "menerima kiriman",
+      menganggur: "tidak ada tugas", absen: "tidak masuk" })[s.status];
+    this.daftarStaf.replaceChildren(...this.staf.map(s => {
+      const li = document.createElement("li"), n = document.createElement("span");
+      n.textContent = NAMA_STAF[s.kelompok] + " " + s.nomor + ": ";
+      li.append(n, kerja(s));
+      return li;
+    }));
+  }
+  tulisPanel() {
+    const kunci = this.tombol.has(diamati) ? diamati : "pelanggan", catatan = this.catatan.get(kunci) ?? [];
+    const tanda = kunci + this.ke + catatan.length + (catatan[0]?.t ?? "");
+    if (tanda === this.tandaPanel) return;
+    this.tandaPanel = tanda;
+    for (const [k, b] of this.tombol) b.setAttribute("aria-pressed", k === kunci);
+    const buat = (tag, kelas, teks) => { const e = document.createElement(tag); e.className = kelas; e.textContent = teks; return e; };
+    const L = this.d.logika, aturan = document.createElement("div");
+    const tulisAturan = (judul, bagian) => {
+      const terakhir = catatan.find(c => c.bagian === bagian), ol = document.createElement("ol");
+      L[bagian].forEach((a, i) => ol.append(buat("li", !a.aktif ? "mati" : terakhir?.aturan === i ? "pakai" : "",
+        `${i + 1}. ${a.jika} → ${a.maka}`)));
+      aturan.append(buat("h4", "", judul), ol);
+    };
+    if (kunci === "pelanggan") { tulisAturan("Saat rak kosong", "pelanggan_rak"); tulisAturan("Saat tiba di antrean", "pelanggan_antrean"); }
+    else if (kunci === "kepala") {
+      const ol = document.createElement("ol");
+      L.urutan_tugas.forEach((x, i) => ol.append(buat("li", "", `${i + 1}. ${x}`)));
+      aturan.append(buat("h4", "", "Urutan tugas rak"), ol);
+      tulisAturan("Pesanan saat toko tutup, tiap kategori", "pesanan");
+    } else tulisAturan("Aturan, yang terakhir dipakai ditandai", "staf_" + this.staf[Number(kunci.slice(4))].kelompok);
+    const log = document.createElement("div"), ul = document.createElement("ul");
+    log.className = "catatan";
+    for (const c of catatan) {
+      const li = document.createElement("li");
+      li.append(buat("time", "", jamTeks(c.t)), c.teks);
+      ul.append(li);
+    }
+    log.append(buat("h4", "", "Keputusan terakhir"), catatan.length ? ul : buat("p", "petunjuk", kunci === "kepala"
+      ? "Memesan saat toko tutup. Geser waktu ke ujung untuk melihatnya." : "Belum ada keputusan sejak toko buka."));
+    this.isiPanel.replaceChildren(aturan, log);
+  }
+  lukis(t, detik) {
+    if (ragam === "3d") this.adegan.gambar(this, t, detik, kamera);
+    else this.gambar(t);
+  }
+  gambar(t) {
+    const cw = this.kanvas.clientWidth, skala = cw / LEBAR, dpr = window.devicePixelRatio || 1;
+    const lw = Math.round(cw * dpr), lh = Math.round(cw * TINGGI / LEBAR * dpr);
+    if (this.kanvas.width !== lw || this.kanvas.height !== lh) { this.kanvas.width = lw; this.kanvas.height = lh; }
+    const c = this.kanvas.getContext("2d");
+    c.setTransform(skala * dpr, 0, 0, skala * dpr, 0, 0);
+    c.clearRect(0, 0, LEBAR, TINGGI);
+    // Tulisan tidak boleh lebih kecil dari 11 piksel di layar sempit.
+    const huruf = (n, tebal = "") => { c.font = `${tebal} ${Math.max(n, 11 / skala)}px system-ui, sans-serif`; };
+    const teks = (s, x, y, warna, rata = "left") => { c.fillStyle = warna; c.textAlign = rata; c.fillText(s, x, y); };
+    const kotak = (x, y, w, h, r, warna) => { c.fillStyle = warna; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); };
+    c.textBaseline = "alphabetic";
+
+    kotak(0, 0, LEBAR, 40, 0, W.bidang);
+    huruf(15, "600");
+    teks("Gudang", 20, 26, W.redup);
+    teks("Pintu", 990, PINTU.y - 18, W.redup, "right");
+    kotak(994, PINTU.y - 14, 6, 40, 2, W.redup);
+
+    for (let k = 0; k < this.rak.length; k++) {
+      const { x, y } = rakDi(k), isi = this.rak[k], kosong = isi === 0, tipis = isi <= this.d.menipis;
+      huruf(15, "600");
+      teks("Rak " + (k + 1), x, y - 2, W.teks);
+      huruf(15, kosong ? "600" : "");
+      teks(kosong ? (this.gudang[k] ? "Kosong" : "Habis") : isi + "/" + this.d.kapasitas, x + LEBAR_RAK, y - 2,
+        kosong ? W.bahaya : W.redup, "right");
+      kotak(x, y + 6, LEBAR_RAK, 24, 4, W.bidang);
+      if (isi) kotak(x, y + 6, Math.max(LEBAR_RAK * isi / this.d.kapasitas, 6), 24, 4, tipis ? W.tipis : W.isi);
+      if (kosong) { c.strokeStyle = W.bahaya; c.lineWidth = 2.5; c.beginPath(); c.roundRect(x, y + 6, LEBAR_RAK, 24, 4); c.stroke(); }
+    }
+    for (let i = 0; i < this.jumlahKasir; i++) {
+      const k = this.kasir(i), s = this.staf[i], buka = s.lokasi === "kasir" && s.status !== "pindah" && s.status !== "absen";
+      const lebar = Math.min(84, this.jarakKasir - 12);
+      kotak(k.x - lebar / 2, 510, lebar, 22, 4, buka ? W.kasir : W.bidang);
+      huruf(13);
+      if (lebar >= 70) teks(buka ? "Kasir" : "Tutup", k.x, 526, buka ? W.dasar : W.redup, "center");
+    }
+
+    const jari = Math.max(10, 5 / skala), sisi = Math.max(14, 8 / skala);
+    for (const p of this.pelanggan.values()) {
+      const q = p.benda.posisi(t), kesal = p.status === "pergi";
+      c.fillStyle = kesal ? W.bahaya : W.pelanggan;
+      c.strokeStyle = W.dasar; c.lineWidth = 2;
+      c.beginPath(); c.arc(q.x, q.y, jari, 0, 7); c.fill(); c.stroke();
+      const tanda = kesal ? "pergi" : p.tanda && t - p.tanda.t < 0.8 ? p.tanda.teks : "";
+      if (tanda) { huruf(14, "600"); teks(tanda, Math.min(Math.max(q.x, 30), 965), q.y + jari + Math.max(14, 11 / skala), W.bahaya, "center"); }
+    }
+    for (const s of this.staf) {
+      if (s.status === "absen") continue;
+      const q = s.benda.posisi(t);
+      c.strokeStyle = W.dasar; c.lineWidth = 2;
+      c.fillStyle = W[s.kelompok];
+      c.beginPath(); c.roundRect(q.x - sisi, q.y - sisi, 2 * sisi, 2 * sisi, 6); c.fill(); c.stroke();
+      c.font = `700 ${sisi * 1.15}px system-ui, sans-serif`;
+      teks((s.kelompok === "tetap" ? "T" : "S") + s.nomor, q.x, q.y + sisi * 0.4, "#191919", "center");
+    }
+  }
+}
+
+const el = id => document.getElementById(id);
+const kamera = new Kamera();
+let ragam = "3d", diamati = "staf0";
+const toko = DATA.map(d => new Toko(d, el("toko-toko")));
+const awal = Math.min(...toko.map(t => t.d.buka));
+const akhir = Math.max(...toko.map(t => Math.max(t.d.tutup, t.d.peristiwa.length ? t.d.peristiwa[t.d.peristiwa.length - 1][0] + 1 : 0)));
+const sibuk = toko[0].d.sibuk;
+let t = Math.max(sibuk, awal), jalan = false, terakhir = 0, detik = 0, terjadwal = false;
+
+function tulisLegenda() {
+  const umum = [[W.tetap, "3px", "T: staf tetap"], [W.serbaguna, "3px", "S: staf serbaguna"]];
+  const isi = ragam === "3d"
+    ? [...umum, ["#24476b", "3px", "Rak terisi"], ["#e0a21c", "3px", "Rak menipis"], ["#c62828", "3px", "Rak kosong, atau pelanggan batal membeli"]]
+    : [[W.pelanggan, "50%", "Pelanggan"], ...umum, [W.isi, "3px", "Isi rak"], [W.tipis, "3px", "Rak menipis"],
+      [W.bahaya, "3px", "Rak kosong, atau pelanggan pergi tanpa membeli"]];
+  el("legenda").replaceChildren(...isi.map(([warna, bulat, teks]) => {
+    const li = document.createElement("li"), k = document.createElement("i");
+    k.style.background = warna; k.style.borderRadius = bulat;
+    li.append(k, teks);
+    return li;
+  }));
+}
+function pakaiRagam(r) {
+  const bisa = toko.every(x => x.adegan);
+  ragam = bisa ? r : "2d";
+  el("ragam").value = ragam; el("ragam").disabled = !bisa; el("tanpa3d").hidden = bisa;
+  el("kamera").hidden = ragam !== "3d";
+  for (const x of toko) { x.bingkai.hidden = ragam !== "3d"; x.kanvas.hidden = ragam === "3d"; }
+  tulisLegenda(); tampil();
+}
+
+function tampil() {
+  el("jam").textContent = jamTeks(t);
+  el("waktu").value = t;
+  el("waktu").setAttribute("aria-valuetext", "pukul " + jamTeks(t));
+  for (const x of toko) { x.maju(t); x.tulis(); x.tulisPanel(); x.lukis(t, detik); }
+}
+function jadwalkan() {
+  if (!terjadwal) { terjadwal = true; terakhir = performance.now(); requestAnimationFrame(bingkai); }
+}
+function atur(nyala) {
+  if (nyala && t >= akhir) t = awal;
+  jalan = nyala;
+  el("putar").textContent = nyala ? "Jeda" : "Putar";
+  if (nyala) jadwalkan();
+}
+function bingkai(kini) {
+  terjadwal = false;
+  const dt = Math.min(Math.max(kini - terakhir, 0) / 1000, 0.1), kameraGerak = kamera.maju(dt);
+  if (jalan) { t = Math.min(t + dt * Number(el("laju").value), akhir); detik += dt; }
+  tampil();
+  if (jalan && t >= akhir) atur(false);
+  if (jalan || kameraGerak) { terjadwal = true; terakhir = kini; requestAnimationFrame(bingkai); }
+}
+function pilihSudut(nama) {
+  kamera.pilih(nama);
+  for (const b of document.querySelectorAll("[data-sudut]")) b.setAttribute("aria-pressed", b.dataset.sudut === nama);
+  jadwalkan();
+}
+for (const b of document.querySelectorAll("[data-sudut]")) b.onclick = () => pilihSudut(b.dataset.sudut);
+el("dekat").onclick = () => { kamera.dekat(.8); jadwalkan(); };
+el("jauh").onclick = () => { kamera.dekat(1.25); jadwalkan(); };
+for (const { bingkai: b } of toko) {
+  const jari = new Map();
+  b.onpointerdown = e => { jari.set(e.pointerId, [e.clientX, e.clientY]); b.setPointerCapture(e.pointerId); };
+  b.onpointerup = b.onpointercancel = e => jari.delete(e.pointerId);
+  b.onpointermove = e => {
+    const lama = jari.get(e.pointerId);
+    if (!lama) return;
+    const dx = e.clientX - lama[0], dy = e.clientY - lama[1];
+    if (jari.size === 2) {
+      const lain = [...jari].find(([id]) => id !== e.pointerId)[1];
+      const j = p => Math.max(Math.hypot(p[0] - lain[0], p[1] - lain[1]), 1);
+      kamera.dekat(j(lama) / j([e.clientX, e.clientY]));
+    } else if (e.shiftKey) kamera.geser(dx, dy);
+    else kamera.putar(dx, dy);
+    jari.set(e.pointerId, [e.clientX, e.clientY]);
+    jadwalkan();
+  };
+  b.addEventListener("wheel", e => {
+    if (!e.ctrlKey && !e.metaKey) return;  // gulir biasa tetap menggulir halaman
+    e.preventDefault(); kamera.dekat(Math.exp(Math.max(-60, Math.min(60, e.deltaY)) * .008)); jadwalkan();
+  }, { passive: false });
+  b.onkeydown = e => {
+    const aksi = { ArrowLeft: () => kamera.putar(30, 0), ArrowRight: () => kamera.putar(-30, 0), ArrowUp: () => kamera.putar(0, 20),
+      ArrowDown: () => kamera.putar(0, -20), "+": () => kamera.dekat(.85), "=": () => kamera.dekat(.85), "-": () => kamera.dekat(1.18) }[e.key];
+    if (aksi && !e.ctrlKey && !e.metaKey) { e.preventDefault(); aksi(); jadwalkan(); }
+  };
+}
+el("waktu").min = awal; el("waktu").max = akhir;
+el("putar").onclick = () => atur(!jalan);
+el("ragam").onchange = e => pakaiRagam(e.target.value);
+el("waktu").oninput = e => { t = Number(e.target.value); tampil(); };
+el("ke-buka").onclick = () => { t = awal; tampil(); };
+el("ke-sibuk").onclick = () => { t = sibuk; tampil(); };
+addEventListener("resize", tampil);
+pakaiRagam("3d");
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) atur(true);
+</script>
+</body>
+</html>

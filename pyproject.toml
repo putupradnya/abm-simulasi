@@ -1,0 +1,28 @@
+[project]
+name = "abm-simulasi"
+version = "0.1.0"
+description = "Simulasi berbasis agen untuk minimarket, port, dan manufaktur"
+requires-python = ">=3.12"
+dependencies = [
+    "mesa>=3.5.4,<3.6",
+    "numpy",
+    "scipy",
+    "pandas",
+    "pyarrow",
+    "pydantic>=2",
+    "pyyaml",
+    "streamlit",
+    "plotly",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["uji"]
+python_files = ["uji_*.py"]
+python_functions = ["uji_*"]
+pythonpath = ["."]

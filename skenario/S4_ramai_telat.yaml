@@ -1,0 +1,6 @@
+versi_skema: 1
+domain: minimarket
+nama: Ramai dan telat kirim
+dasar: S1_ramai
+kejadian:
+  - {jenis: telat_kirim, hari: 10, mundur_hari: 1}
